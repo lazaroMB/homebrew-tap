@@ -3,9 +3,9 @@
 cask "crest" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.21.0"
-  sha256 arm:   "290ce065baae8b5f574c271193273268e3f44dbb4d68a8ddfcdb9f8a4018b5bf",
-         intel: "413ee50d5a3dbb4385ae85f59fc92b46b354fd1c0af0ce06d390aa7b8c39e6c4"
+  version "0.22.0"
+  sha256 arm:   "6b2e9294b7def45789ebfca9eec70d225ab6e801c309dced62a8d7e56005383d",
+         intel: "03e29da5b3e474af6f3e2bbfaaac0396fd79e55a3cdf7dcf426ab882a43e0eac"
 
   url "https://github.com/lazaroMB/crest/releases/download/v#{version}/crest-#{version}-#{arch}-apple-darwin.tar.gz"
   name "crest"
